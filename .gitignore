@@ -1,0 +1,14 @@
+# Build artifacts
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
